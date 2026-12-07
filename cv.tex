@@ -1,0 +1,81 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.72in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+\definecolor{cardinal}{HTML}{7E293B}
+\definecolor{ink}{HTML}{241E1B}
+\definecolor{muted}{HTML}{655950}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=cardinal,
+  pdftitle={Yuqian Zhang - Curriculum Vitae},
+  pdfauthor={Yuqian Zhang},
+  pdflang={en-US}
+}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{11pt}%
+  {\large\bfseries\color{cardinal}#1}\par
+  \vspace{2pt}{\color{cardinal!36}\hrule height .55pt}\vspace{5pt}%
+}
+
+\newcommand{\entry}[3]{%
+  \noindent\textbf{#1}\hfill{\small\color{muted}#2}\par
+  \noindent #3\par\addvspace{4pt}%
+}
+
+\begin{document}
+\color{ink}
+{\fontsize{26}{30}\selectfont\bfseries Yuqian Zhang}\par
+\vspace{3pt}
+Ph.D. Student in Operations Research, University of Southern California\par
+\vspace{2pt}
+\href{mailto:yuqianz@usc.edu}{yuqianz@usc.edu}
+\enspace\textperiodcentered\enspace
+\href{https://yuqian-zh.github.io/}{yuqian-zh.github.io}
+\enspace\textperiodcentered\enspace Los Angeles, CA
+
+\cvsection{Education}
+\entry{University of Southern California}{2025--2028 (expected)}{%
+  Ph.D. in Operations Research \textperiodcentered\ Advisor: Meisam Razaviyayn\par
+  Ph.D. certificate program in Operations Research and Artificial Intelligence (ORAI)}
+\entry{New York University, Courant Institute}{2024--2025}{M.S. in Mathematics}
+\entry{New York University, College of Arts and Science}{2020--2024}{%
+  B.A. in Mathematics and Economics, minor in History \textperiodcentered\ Magna cum laude}
+
+\cvsection{Research Interests}
+Bilevel optimization, nonconvex--nonconcave min--max optimization, adversarial learning, first- and zeroth-order methods, oracle complexity, and machine learning for music.
+
+\cvsection{Working Paper and Talk}
+\entry{Finite-Inner-Loop Analysis for Nonconvex Bilevel Optimization}{}{Working paper in preparation.}
+\entry{INFORMS Annual Meeting, Nonlinear Optimization Cluster}{2026}{%
+  Presented \emph{Finite-Inner-Loop Analysis for Nonconvex Bilevel Optimization}. Co-chaired a session with Selina Xiao. San Francisco, CA.}
+
+\cvsection{Research and Professional Experience}
+\entry{USC Viterbi School of Engineering}{2025--present}{%
+  Research Assistant \textperiodcentered\ Bilevel and min--max optimization with unrolled first- and zeroth-order methods.}
+\entry{MuCue}{Summer 2026}{%
+  AI Researcher \textperiodcentered\ Music transcription, chord and beat recognition, arrangement, and fingering generation.}
+\entry{Innovation AI Corporation}{Summer 2025}{%
+  Quantitative Finance Intern \textperiodcentered\ Sentiment-augmented price prediction and strategy backtesting.}
+\entry{NYU Shanghai, Data Science \& Mathematics}{2024--2025}{%
+  Research Assistant \textperiodcentered\ Economic Model-Informed Neural Networks and neural operators for PDE-based value functions.}
+\entry{Wharton School \& Miami Herbert Business School}{2024--2025}{%
+  Research Assistant \textperiodcentered\ Structural estimation with hidden Markov models and EM on nursing-home data.}
+\entry{NYU Stern School of Business}{Summer 2024}{%
+  Research Assistant \textperiodcentered\ Online learning policies via dynamic MDPs under budget constraints.}
+
+\cvsection{Honors}
+USC--Meta Center for Research and Education in AI and Learning, first-year scholarship\par
+Dean's Undergraduate Research Fund Grant, New York University (2023, 2024)
+
+\end{document}

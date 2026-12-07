@@ -1,148 +1,180 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yuqian Zhang</title>
-  <meta name="description" content="Yuqian Zhang — Ph.D. student in Operations Research at USC, working on bilevel and nonconvex–nonconcave min–max optimization.">
+  <meta name="description" content="Yuqian Zhang is a Ph.D. student in Operations Research at USC, studying bilevel and nonconvex–nonconcave min–max optimization.">
+  <meta name="theme-color" content="#faf7f1">
   <meta property="og:title" content="Yuqian Zhang">
-  <meta property="og:description" content="Ph.D. student in Operations Research at USC. Bilevel optimization, min–max optimization, adversarial learning.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23990000'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle'%3EYZ%3C/text%3E%3C/svg%3E">
+  <meta property="og:description" content="Operations Research Ph.D. student at the University of Southern California.">
+  <meta property="og:url" content="https://yuqian-zh.github.io/">
+  <link rel="canonical" href="https://yuqian-zh.github.io/">
   <link rel="stylesheet" href="style.css">
+  <title>Yuqian Zhang · Operations Research</title>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+
   <header class="site-header">
-    <nav class="wrap">
-      <a class="brand" href="#top">Yuqian Zhang</a>
-      <ul>
+    <nav class="wrap header-inner" aria-label="Main navigation">
+      <a href="#top" class="brand">Yuqian Zhang</a>
+      <ul class="navigation" role="list">
         <li><a href="#research">Research</a></li>
-        <li><a href="#news">News</a></li>
         <li><a href="#papers">Papers &amp; Talks</a></li>
-        <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
+        <li><a href="#personal">Personal</a></li>
+        <li><a class="nav-cv" href="cv.pdf" aria-label="CV (PDF)">CV <span aria-hidden="true">↗</span></a></li>
       </ul>
     </nav>
   </header>
 
-  <main class="wrap" id="top">
-    <section class="intro">
-      <div class="avatar" aria-hidden="true">YZ</div>
+  <main id="content" class="wrap">
+    <section class="intro" aria-labelledby="name">
       <div>
-        <h1>Yuqian Zhang</h1>
-        <p class="role">Ph.D. Student, Operations Research<br>
-          <a href="https://viterbischool.usc.edu/">USC Viterbi School of Engineering</a> · Los Angeles, CA</p>
-        <p class="links">
-          <a href="mailto:yuqianz@usc.edu">Email</a>
-          <a href="https://github.com/Yuqian-ZH">GitHub</a>
-          <a href="https://www.linkedin.com/in/yuqian-zhang-18b5b4225/">LinkedIn</a>
-        </p>
+        <p class="eyebrow">Ph.D. Student in Operations Research</p>
+        <h1 id="name">Yuqian Zhang</h1>
+        <p class="affiliation"><a href="https://viterbischool.usc.edu/">University of Southern California</a></p>
+        <p class="intro-summary">I study optimization problems with nested or adversarial structure, with a focus on bilevel and nonconvex–nonconcave min–max optimization.</p>
+        <div class="intro-links">
+          <a class="primary-link" href="cv.pdf">View CV <span class="file-type">PDF</span></a>
+          <a class="text-link" href="mailto:yuqianz@usc.edu">Email me <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="profile">
+        <dl>
+          <div>
+            <dt>Advisor</dt>
+            <dd><a href="https://meisamr.github.io/">Meisam Razaviyayn <span class="arrow" aria-hidden="true">↗</span></a></dd>
+          </div>
+          <div>
+            <dt>Research group</dt>
+            <dd>Optimization for Data-Driven Science (ODDS)</dd>
+          </div>
+          <div>
+            <dt>Based in</dt>
+            <dd>Los Angeles, California</dd>
+          </div>
+        </dl>
+        <ul class="profile-links" role="list">
+          <li><a href="https://github.com/Yuqian-ZH">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/yuqian-zhang-18b5b4225/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        </ul>
       </div>
     </section>
 
-    <section class="about">
-      <p>I am a Ph.D. student in Operations Research at the University of Southern California, advised by
-        <a href="https://meisamr.github.io/">Prof. Meisam Razaviyayn</a> in the Optimization for Data-Driven Science (ODDS) research group.
-        I am also in the Ph.D. certificate program in
-        <a href="https://sites.google.com/usc.edu/usc-nrt-orai/">Operations Research and Artificial Intelligence (ORAI)</a>,
-        and received a first-year scholarship from the USC–Meta Center for Research and Education in AI and Learning.</p>
-      <p>My research studies optimization problems with nested or adversarial structure: bilevel optimization and
-        <strong>nonconvex–nonconcave min–max</strong> problems that lie outside the usual concave, PL, or monotone variational-inequality settings.
-        I analyze unrolled first-order and zeroth-order methods, with a focus on convergence rates, stationarity guarantees, and oracle complexity.</p>
-      <p>Before USC, I received a B.A. in Mathematics and Economics (magna cum laude, minor in History) and an M.S. in Mathematics
-        from New York University's College of Arts and Science and Courant Institute.</p>
+    <section class="section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <div class="section-body">
+        <p>My research focuses on bilevel and nonconvex–nonconcave min–max problems outside the usual concavity, Polyak–Łojasiewicz, or monotone variational inequality settings. I analyze unrolled first-order and zeroth-order methods, with a focus on convergence rates, stationarity guarantees, and oracle complexity.</p>
+        <p>At USC, I am also in the Ph.D. certificate program in <a href="https://sites.google.com/usc.edu/usc-nrt-orai/">Operations Research and Artificial Intelligence (ORAI)</a> and received a first-year scholarship from the USC–Meta Center for Research and Education in AI and Learning.</p>
+        <ul class="topics" role="list" aria-label="Research interests">
+          <li>Bilevel optimization</li>
+          <li>Nonconvex–nonconcave min–max optimization</li>
+          <li>First- and zeroth-order methods</li>
+          <li>Oracle complexity</li>
+          <li>Adversarial learning</li>
+          <li>Machine learning for music</li>
+        </ul>
+      </div>
     </section>
 
-    <section id="research">
-      <h2>Research Interests</h2>
-      <ul class="tags">
-        <li>Bilevel optimization</li>
-        <li>Nonconvex–nonconcave min–max optimization</li>
-        <li>Adversarial learning</li>
-        <li>Zeroth-order &amp; first-order methods</li>
-        <li>Oracle complexity</li>
-        <li>Machine learning for music</li>
-      </ul>
+    <section class="section" id="papers" aria-labelledby="papers-title">
+      <h2 id="papers-title">Papers &amp; Talks</h2>
+      <div class="section-body work-list">
+        <article class="work-card">
+          <div class="work-kind">Working paper</div>
+          <h3>Finite-Inner-Loop Analysis for Nonconvex Bilevel Optimization</h3>
+          <p>In preparation</p>
+        </article>
+        <article class="work-card">
+          <div class="work-kind">Talk</div>
+          <h3>Finite-Inner-Loop Analysis for Nonconvex Bilevel Optimization</h3>
+          <p>INFORMS Annual Meeting, Nonlinear Optimization Cluster · San Francisco, CA · 2026</p>
+        </article>
+      </div>
     </section>
 
-    <section id="news">
-      <h2>News</h2>
-      <ul class="news">
-        <li><span class="date">2026</span> Gave a talk at the <strong>INFORMS Annual Meeting</strong> in San Francisco and co-chaired a session in the Nonlinear Optimization cluster with Selina Xiao.</li>
-        <li><span class="date">Summer 2026</span> AI Researcher at <a href="https://mucue.ai/">MuCue</a>, building music transcription and arrangement models.</li>
-        <li><span class="date">Aug 2025</span> Started my Ph.D. in Operations Research at USC.</li>
-        <li><span class="date">May 2025</span> Finished my M.S. in Mathematics at NYU Courant.</li>
-      </ul>
-    </section>
-
-    <section id="papers">
-      <h2>Papers &amp; Talks</h2>
-      <h3>Working papers</h3>
-      <ul class="pubs">
+    <section class="section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <ul class="section-body entries" role="list">
         <li>
-          <span class="title">Finite-Inner-Loop Analysis for Nonconvex Bilevel Optimization</span>
-          <span class="venue">Working paper, in preparation.</span>
-        </li>
-      </ul>
-      <h3>Talks</h3>
-      <ul class="pubs">
-        <li>
-          <span class="title">Finite-Inner-Loop Analysis for Nonconvex Bilevel Optimization</span>
-          <span class="venue">INFORMS Annual Meeting, Nonlinear Optimization Cluster · San Francisco, CA · 2026</span>
-        </li>
-      </ul>
-    </section>
-
-    <section id="experience">
-      <h2>Experience</h2>
-      <ul class="timeline">
-        <li>
-          <div class="row"><strong>USC Viterbi School of Engineering</strong><span>2025 – present</span></div>
-          <div class="sub">Research Assistant · Bilevel and min–max optimization; first- and zeroth-order unrolled methods</div>
+          <h3>University of Southern California</h3>
+          <p class="entry-date">2025–2028 (expected)</p>
+          <p class="entry-detail">Ph.D. in Operations Research · Advisor: Meisam Razaviyayn</p>
         </li>
         <li>
-          <div class="row"><strong><a href="https://mucue.ai/">MuCue</a></strong><span>Summer 2026</span></div>
-          <div class="sub">AI Researcher · Transformer-based multi-instrument transcription, chord and beat recognition, a cappella SATB arrangement, fingering generation as constrained sequential optimization</div>
+          <h3>New York University, Courant Institute</h3>
+          <p class="entry-date">2024–2025</p>
+          <p class="entry-detail">M.S. in Mathematics</p>
         </li>
         <li>
-          <div class="row"><strong>Innovation AI Corporation</strong><span>Summer 2025</span></div>
-          <div class="sub">Quantitative Finance Intern · Sentiment-augmented ML models for price prediction and strategy backtesting</div>
-        </li>
-        <li>
-          <div class="row"><strong>NYU Shanghai, Data Science &amp; Mathematics</strong><span>2024 – 2025</span></div>
-          <div class="sub">Research Assistant · Economic Model-Informed Neural Networks (EMINNs) and neural operators for PDE-based value functions</div>
-        </li>
-        <li>
-          <div class="row"><strong>Wharton School (UPenn) &amp; Miami Herbert Business School</strong><span>2024 – 2025</span></div>
-          <div class="sub">Research Assistant · Structural estimation with hidden Markov models and EM on large-scale nursing-home data</div>
-        </li>
-        <li>
-          <div class="row"><strong>NYU Stern School of Business</strong><span>Summer 2024</span></div>
-          <div class="sub">Research Assistant · Online learning policies via dynamic MDPs under budget constraints</div>
+          <h3>New York University, College of Arts and Science</h3>
+          <p class="entry-date">2020–2024</p>
+          <p class="entry-detail">B.A. in Mathematics and Economics, minor in History · Magna cum laude · DURF Research Grant (2023, 2024)</p>
         </li>
       </ul>
     </section>
 
-    <section id="education">
-      <h2>Education</h2>
-      <ul class="timeline">
+    <section class="section" id="news" aria-labelledby="news-title">
+      <h2 id="news-title">News</h2>
+      <ul class="section-body updates" role="list">
+        <li><span class="entry-date">2026</span><span>Gave a talk at the <strong>INFORMS Annual Meeting</strong> in San Francisco and co-chaired a session in the Nonlinear Optimization cluster with Selina Xiao.</span></li>
+        <li><span class="entry-date">Summer 2026</span><span>Joined <a href="https://mucue.ai/">MuCue</a> as an AI researcher, building music transcription and arrangement models.</span></li>
+        <li><span class="entry-date">August 2025</span><span>Started my Ph.D. in Operations Research at USC.</span></li>
+        <li><span class="entry-date">May 2025</span><span>Finished my M.S. in Mathematics at NYU Courant.</span></li>
+      </ul>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ul class="section-body entries" role="list">
         <li>
-          <div class="row"><strong>University of Southern California</strong><span>2025 – 2028 (expected)</span></div>
-          <div class="sub">Ph.D. in Operations Research · Advisor: Meisam Razaviyayn</div>
+          <h3>USC Viterbi School of Engineering</h3>
+          <p class="entry-date">2025–present</p>
+          <p class="entry-detail">Research Assistant · Bilevel and min–max optimization using first- and zeroth-order unrolled methods</p>
         </li>
         <li>
-          <div class="row"><strong>New York University, Courant Institute</strong><span>2024 – 2025</span></div>
-          <div class="sub">M.S. in Mathematics</div>
+          <h3><a href="https://mucue.ai/">MuCue</a></h3>
+          <p class="entry-date">Summer 2026</p>
+          <p class="entry-detail">AI Researcher · Transformer-based multi-instrument transcription, chord and beat recognition, a cappella SATB arrangement, and fingering generation as constrained sequential optimization</p>
         </li>
         <li>
-          <div class="row"><strong>New York University, College of Arts and Science</strong><span>2020 – 2024</span></div>
-          <div class="sub">B.A. in Mathematics and Economics, Minor in History · Magna cum laude · DURF Research Grant (2023, 2024)</div>
+          <h3>Innovation AI Corporation</h3>
+          <p class="entry-date">Summer 2025</p>
+          <p class="entry-detail">Quantitative Finance Intern · Sentiment-augmented machine learning models for price prediction and strategy backtesting</p>
+        </li>
+        <li>
+          <h3>NYU Shanghai, Data Science &amp; Mathematics</h3>
+          <p class="entry-date">2024–2025</p>
+          <p class="entry-detail">Research Assistant · Economic Model-Informed Neural Networks (EMINNs) and neural operators for PDE-based value functions</p>
+        </li>
+        <li>
+          <h3>Wharton School &amp; Miami Herbert Business School</h3>
+          <p class="entry-date">2024–2025</p>
+          <p class="entry-detail">Research Assistant · Structural estimation with hidden Markov models and EM on large-scale nursing-home data</p>
+        </li>
+        <li>
+          <h3>NYU Stern School of Business</h3>
+          <p class="entry-date">Summer 2024</p>
+          <p class="entry-detail">Research Assistant · Online learning policies via dynamic MDPs under budget constraints</p>
         </li>
       </ul>
+    </section>
+
+    <section class="section" id="personal" aria-labelledby="personal-title">
+      <h2 id="personal-title">Personal interests</h2>
+      <div class="section-body">
+        <p>Outside research, I enjoy practicing calligraphy.</p>
+      </div>
     </section>
   </main>
 
-  <footer class="wrap">
-    <p>© 2026 Yuqian Zhang · Last updated December 2026</p>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Yuqian Zhang</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
   </footer>
 </body>
 </html>
